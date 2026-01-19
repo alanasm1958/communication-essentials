@@ -4,12 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
-  Users,
-  GraduationCap,
   Building2,
   BarChart3,
-  Settings,
-  LogOut,
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
@@ -18,11 +14,8 @@ import { useState } from "react";
 
 const navigation = [
   { name: "Dashboard", href: "/", icon: LayoutDashboard },
-  { name: "Youth", href: "/youth", icon: Users },
-  { name: "Trainers", href: "/trainers", icon: GraduationCap },
   { name: "Partners", href: "/partners", icon: Building2 },
   { name: "Analytics", href: "/analytics", icon: BarChart3 },
-  { name: "Settings", href: "/settings", icon: Settings },
 ];
 
 export function Sidebar() {
@@ -83,16 +76,11 @@ export function Sidebar() {
           })}
         </nav>
 
-        {/* Bottom section */}
+        {/* Footer */}
         <div className="border-t border-gray-100 p-3">
-          <button
-            className={cn(
-              "flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors"
-            )}
-          >
-            <LogOut className="h-5 w-5 flex-shrink-0" />
-            {!collapsed && <span>Sign Out</span>}
-          </button>
+          <p className={cn("text-xs text-gray-400 text-center", collapsed && "hidden")}>
+            AI for Future Builders
+          </p>
         </div>
       </div>
     </aside>

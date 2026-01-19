@@ -47,16 +47,16 @@ export const ageGroupChartData: AgeGroupChartData[] = [
   { name: "30-35", kenya: 270, senegal: 179, ethiopia: 320 },
 ];
 
-// Completion rates over time (monthly data)
+// Completion rates over time (monthly data) - Program started May 2025
 export const completionChartData: CompletionChartData[] = [
-  { month: "Mar 2024", completed: 450, enrolled: 1200 },
-  { month: "Apr 2024", completed: 1250, enrolled: 2800 },
-  { month: "May 2024", completed: 2400, enrolled: 4500 },
-  { month: "Jun 2024", completed: 3800, enrolled: 6200 },
-  { month: "Jul 2024", completed: 5200, enrolled: 7800 },
-  { month: "Aug 2024", completed: 6500, enrolled: 8600 },
-  { month: "Sep 2024", completed: 7400, enrolled: 9200 },
-  { month: "Oct 2024", completed: 8172, enrolled: 9615 },
+  { month: "May 2025", completed: 0, enrolled: 2400 },
+  { month: "Jun 2025", completed: 0, enrolled: 4200 },
+  { month: "Jul 2025", completed: 0, enrolled: 5800 },
+  { month: "Aug 2025", completed: 1850, enrolled: 7200 },
+  { month: "Sep 2025", completed: 3400, enrolled: 8100 },
+  { month: "Oct 2025", completed: 5200, enrolled: 8800 },
+  { month: "Nov 2025", completed: 6800, enrolled: 9200 },
+  { month: "Dec 2025", completed: 8172, enrolled: 9615 },
 ];
 
 // Country-specific statistics
@@ -87,14 +87,14 @@ export const countryStats = {
   },
 };
 
-// Impact metrics
+// Impact metrics (8 months since May 2025)
 export const impactMetrics = {
-  employedFullTime: 1923,
-  employedPartTime: 1442,
-  selfEmployed: 1154,
-  furtherEducation: 962,
+  employedFullTime: 407,
+  employedPartTime: 296,
+  selfEmployed: 241,
+  furtherEducation: 185,
   aiProjectsLaunched: 487,
-  startupsFound: 67,
-  farmersReached: 8500,
-  studentsUsingAITools: 12000,
+  startupsRegistered: 45,
+  farmersReached: 6800,
+  studentsUsingAITools: 9500,
 };

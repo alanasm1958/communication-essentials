@@ -38,7 +38,7 @@ export function StatsCard({
   const content = (
     <div
       className={cn(
-        "stats-card bg-gradient-to-br cursor-pointer",
+        "stats-card bg-gradient-to-br h-[140px] flex flex-col justify-between",
         colorStyles[color]
       )}
     >
@@ -48,18 +48,20 @@ export function StatsCard({
           <h3 className="mt-2 text-4xl font-extrabold">
             {isPercentage ? formatPercentage(value) : formatNumber(value)}
           </h3>
-          {trend && (
-            <div className="mt-2 flex items-center gap-1 text-sm text-white/80">
-              <span>
-                {trend.direction === "up" ? "↑" : "↓"} {trend.value}%
-              </span>
-              <span className="text-white/60">vs last period</span>
-            </div>
-          )}
         </div>
         <div className="rounded-xl bg-white/10 p-3">
           <Icon className="h-8 w-8" />
         </div>
+      </div>
+      <div className="h-6">
+        {trend && (
+          <div className="flex items-center gap-1 text-sm text-white/80">
+            <span>
+              {trend.direction === "up" ? "↑" : "↓"} {trend.value}%
+            </span>
+            <span className="text-white/60">vs last period</span>
+          </div>
+        )}
       </div>
     </div>
   );

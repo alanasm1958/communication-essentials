@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Building2, Plus, Download, Mail, ExternalLink, Users } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Building2, Mail, Users } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { mockPartnersData, getPartnerTypeLabel, getPartnerTypeColor } from "@/lib/mockPartnersData";
 import { getCountryName } from "@/lib/mockYouthData";
@@ -45,16 +44,6 @@ export default function PartnersPage() {
                   38 Partners across 3 African countries
                 </p>
               </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <Button variant="outline" size="sm">
-                <Download className="w-4 h-4 mr-2" />
-                Export
-              </Button>
-              <Button size="sm">
-                <Plus className="w-4 h-4 mr-2" />
-                Add Partner
-              </Button>
             </div>
           </div>
         </div>
