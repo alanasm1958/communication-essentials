@@ -15,7 +15,7 @@ export interface Partner {
   id: string;
   name: string;
   type: "client" | "university" | "government" | "ngo" | "innovation_hub" | "private_sector";
-  country_id: string;
+  country_id: string | null;
   logo_url?: string;
   website?: string;
   contact_person?: string;
